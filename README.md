@@ -2,9 +2,10 @@
 
 **Public beta v0.1 — April 2026**
 Voice-enabled behavioral training simulator for parents of neurodiverse children.
-Practice real-life crisis situations · Immediate feedback · ABA/PBS framework · Free & open-source.
+Practice real-life crisis situations · Immediate feedback · ABA/PBS framework · Free & source-available for non-commercial use.
 
-[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+[![Code: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/Code-PolyForm%20Noncommercial%201.0.0-lightgrey.svg)](LICENSE)
+[![Content: CC BY-NC-SA 4.0](https://img.shields.io/badge/Content-CC%20BY--NC--SA%204.0-lightgrey.svg)](LICENSE-CONTENT)
 [![Nonprofit](https://img.shields.io/badge/initiative-nonprofit-green)](https://childlink-ma.org)
 [![RNA](https://img.shields.io/badge/RNA-W941020510-blue)](https://childlink-ma.org)
 
@@ -15,15 +16,17 @@ Practice real-life crisis situations · Immediate feedback · ABA/PBS framework 
 The ChildLink-MA Simulator puts parents in real behavioral situations with an AI-powered child.
 You respond — the simulator evaluates your approach and explains what worked and why.
 
+This repository holds the April 2026 public release (v0.1), with scenarios in EN · FR · AR · ES · PT · SW. The production simulator, live in the ChildLink-MA apps, runs in the six UN languages (Arabic, Chinese, English, French, Russian, Spanish).
+
 > Training tool only. Does not replace professional support.
 
-**Sister repo:** [ChildLink-MA Assistant](https://github.com/childlink-ma/ChildLink-ma) — RAG clinical Q&A assistant.
+**Sister repo:** [ChildLink-MA Assistant](https://github.com/childlink-ma/ChildLink-ma-Assistant) — RAG clinical Q&A assistant.
 
 ---
 
 ## Scenarios
 
-17 scenarios across two conditions, 6 UN languages each.
+17 scenarios across two conditions, available in six languages.
 
 | Condition | Count | Characters |
 |---|---|---|
@@ -32,7 +35,7 @@ You respond — the simulator evaluates your approach and explains what worked a
 
 **Clinical frameworks:** ABA · PBS · Myles & Southwick (Rumbling/Rage/Recovery) · NICE NG11 · AAP 2020 · DSM-5
 
-**Languages:** EN · FR · AR · ES · PT · SW
+**Languages (this release):** EN · FR · AR · ES · PT · SW
 
 ---
 
@@ -65,7 +68,8 @@ ChildLink-simulator/
 ├── README.md
 ├── CONTRIBUTING.md
 ├── SCENARIO_SCHEMA.md              # JSON schema + authoring guide
-├── LICENSE
+├── LICENSE                         # Code: PolyForm Noncommercial 1.0.0
+├── LICENSE-CONTENT                 # Scenarios and docs: CC BY-NC-SA 4.0
 ├── .gitignore
 └── .github/
     └── workflows/
@@ -134,32 +138,31 @@ Scenario validator: specialized educator working with neurodivergent children in
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). We especially welcome:
 - Specialized educators and behavior analysts (BCBA)
-- Translators for the 6 supported languages
+- Translators for the six supported languages
 - Parents with lived experience for scenario realism review
 
 ---
 
-## Performance (v0.1)
+## Release metrics (v0.1)
 
 | Metric | Value |
 |---|---|
 | Scenarios | 17 (8 ASD + 9 T21) |
 | Languages per scenario | 6 |
-| Clinical errors | 0 |
-| Hallucination rate | 0% |
-| Avg latency | 1.4s |
+| Avg latency | 1.4 s |
 
 ---
 
 ## License
 
-[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) — Free for non-commercial use, with attribution, same license.
+- **Code** (`frontend/`, CI): PolyForm Noncommercial License 1.0.0 (see [LICENSE](LICENSE)) — free to use, copy, modify and redeploy for any non-commercial purpose, including by charities, educational and public research institutions, and public health organisations.
+- **Scenarios** (`scenarios/`, `SCENARIO_SCHEMA.md`) **and documentation:** Creative Commons BY-NC-SA 4.0 (see [LICENSE-CONTENT](LICENSE-CONTENT)).
 
 ---
 
 ## Nonprofit
 
-Led by **Dr. Fatima Azzahra Mastari** under the **ChildLink-MA** nonprofit.
-RNA W941020510 · SIRET 989 176 201 00014 · Île-de-France, France.
+Led by **Dr Fatima Azzahra Mastari** under the **ChildLink-MA** nonprofit, a recognised general-interest association.
+RNA W941020510 · SIRET 953 277 122 00019 · Île-de-France, France.
 
 📩 admin@childlink-ma.org · 🌐 childlink-ma.org
